@@ -28,7 +28,7 @@ MK3 gate port are actually parallel to meter rack Gate ports. They are electrica
 
 High light in red color, the 12V and GATE terminal at the power source are the source of meter rack gate signal.
 
-![](https://gitee.com/genyeem/doc/raw/master/202110302109707.png)
+![](https://gitee.com/genyeem/doc/raw/master/202110302143574.png)
 
 # MK3 gate signal routing high light in yellow
 
