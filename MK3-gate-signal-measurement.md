@@ -10,7 +10,7 @@ When Gate on, it shows 11.4Vdc; Gate off it shows 0Vdc.
 
 <iframe height=498 width=510 src="https://www.youtube.com/watch?v=Dgaz9U696Ts" frameborder=0 allowfullscreen></iframe>
 
-<https://www.youtube.com/watch?v=Dgaz9U696Ts>
+click to watch the video <https://www.youtube.com/watch?v=Dgaz9U696Ts>
 
 # Gate signal at the meter rack DB9 gate port in between pin '4' and '8' could also measure the same as video above
 
